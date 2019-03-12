@@ -1,7 +1,7 @@
 # Table of Contents
 1. [File Structure](#filestructure)
-    a. [Client](#client)
-    b. [Server](#server)
+    - [Client](#client)
+    - [Server](#server)
 2. [Database structure](#dbstructure)
 3. [Assumptions and Defaults](#assumpt)
 4. [Future plans](#future)
