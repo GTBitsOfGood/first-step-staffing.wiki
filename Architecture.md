@@ -1,5 +1,7 @@
 # Table of Contents
 1. [File Structure](#filestructure)
+    a. [Client](#client)
+    b. [Server](#server)
 2. [Database structure](#dbstructure)
 3. [Assumptions and Defaults](#assumpt)
 4. [Future plans](#future)
@@ -11,6 +13,11 @@ We are using a MERN Stack.
 Our project is split into 2 subdirectories
   - Client
   - Server
+
+### Client Structure
+Client is split into
+  - public
+  - src
 
 ## Database Structure <a name="dbstructure"></a>
 Our Mongo database is structured as follows:
