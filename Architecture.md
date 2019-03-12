@@ -14,10 +14,34 @@ Our project is split into 2 subdirectories
   - Client
   - Server
 
-### Client Structure
+### Client Structure <a name="client"></a>
 Client is split into
-  - public
-  - src
+  - public:
+  contains static assets e.g. stylesheets, images, fonts, etc.
+  - src:
+  React application
+
+#### src structure <a name="src"></a>
+- actions:
+Redux actions
+- components:
+reusable components
+- constants:
+Redux types
+- pages:
+React pages/containers utilizing components
+- reducers:
+Redux reducers
+- store:
+Redux store
+
+### Server Structure <a name="server"></a>
+Server is split into 3 subfolders
+1. controllers
+2. models
+3. routes
+
+These are all self-explanitory
 
 ## Database Structure <a name="dbstructure"></a>
 Our Mongo database is structured as follows:
