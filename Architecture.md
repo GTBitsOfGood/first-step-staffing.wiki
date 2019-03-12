@@ -1,5 +1,9 @@
+# Table of Contents
+1. [Database structure](#dbstructure)
+
 We are using a MERN Stack.
 ---
+## Database Structure <a name="dbstructure"></a>
 Our Mongo database is structured as follows:
 * location
     - streetNumber: number, required
@@ -15,3 +19,8 @@ Our Mongo database is structured as follows:
     - name: string
     - cost: number
 * job
+    - name: string, required
+    - location: reference to location model, required
+    - peopleNeeded: number, required
+    - transportationType: enum ['Van', 'Uber'], required,
+    - transportationCost: number, required
