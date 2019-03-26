@@ -71,4 +71,4 @@ _These will likely change based off of future plans_
 * Currently location defaults to the Atlanta location
 
 ## Future Plans <a name="future"></a>
-* location will need to be expanded, FFS would like to use the web app in other locations as well. Users should likely be associated with a location
+* location will need to be expanded, FSS would like to use the web app in other locations as well. Users should likely be associated with a location
